@@ -28,7 +28,7 @@ Dicas, prompt e script para fazer a faxina das skills do seu agente (Claude Code
 9. **Nunca apague direto:** mova para uma pasta de backup com data.
 10. **Skill rara entra na hora certa:** guarde numa pasta que o agente nêÂ£o carrega sozinho e peêÂ§a "lêÂª a skill X e segue" quando precisar.
 
-## Prova real (mêÂ¡quina do INEMA, 24/10/2026)
+## Prova real (mêÂ¡quina do ARCKHÉ, 24/10/2026)
 
 Rodando `scripts/auditar_skills.py --dias 90 --projetos ~/projetos`:
 
@@ -58,7 +58,7 @@ VêÂ­deo explicativo (16:9 e 9:16): links em [`VIDEOS.md`](VIDEOS.md).
 
 ---
 
-Projetos e cursos abertos e gratuitos: **https://inema.club**
+Projetos e cursos abertos e gratuitos: **https://ARCKHÉ AI**
 
 ---
 
