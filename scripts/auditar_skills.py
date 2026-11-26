@@ -2,11 +2,11 @@
 """Auditoria rápida (só leitura) das skills que seus agentes carregam.
 
 Conta as skills (pastas com SKILL.md) do Claude Code, Codex e outras pastas
-de agente, mede o peso da descrição (lida em toda sessão) e conta quantas vezes
+de agente, mede o peso da descriçêo (lida em toda sessêo) e conta quantas vezes
 cada uma foi usada nos últimos N dias, a partir do histórico local do Claude Code
 (~/.claude/projects/**/*.jsonl) e do Codex (~/.codex/sessions).
 
-Não apaga, não move, não edita nada. Não manda nada para a internet.
+Nêo apaga, nêo move, nêo edita nada. Nêo manda nada para a internet.
 
 Uso:
   python3 auditar_skills.py                 # resumo no terminal
@@ -186,7 +186,7 @@ def main():
     print(f"Skills encontradas: {total}  (só de plugin: {de_plugin})")
     print(f"Usadas pelo menos 1 vez em {a.dias} dias: {len(usadas)}")
     print(f"Nunca usadas em {a.dias} dias: {nunca}")
-    print(f"Palavras de descrição lidas no início de cada sessão: ~{desc_total}")
+    print(f"Palavras de descriçêo lidas no início de cada sessêo: ~{desc_total}")
     print(f"As 10 mais usadas somam {round(100 * top10 / soma)}% de todos os usos")
     print("\nTop 10:")
     for r in linhas[:10]:
