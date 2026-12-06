@@ -1,4 +1,4 @@
-[![arckhe-jogue-fora-skills — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jogue-fora-skills/)
+[![arckhe-jogue-fora-skills — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jogue-fora-skills/guia/)
 
 # Jogue fora os seus skills
 
